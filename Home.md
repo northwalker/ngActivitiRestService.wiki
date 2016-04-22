@@ -33,16 +33,84 @@ Welcome to the ngActivitiRestService wiki!
   - deleteCandidateStartersFromProcessDefinition
   - getCandidateStartersFromProcessDefinition
 
-##### ModelsService
-  - 
+##### ModelsService [API Doc](http://activiti.org/userguide/#_models)
+  - listModels
+  - getModel
+  - updateModel
+  - createModel
+  - deleteModel
+  - setEditorSourceForModel
+  - getExtraEditorSourceForModel
+  - setExtraEditorSourceForModel
 
 ##### ProcessInstanceService
+  - getProcessInstance
+  - deleteProcessInstance
+  - activateProcessInstance
+  - startProcessInstance
+  - listProcessInstance
+  - queryProcessInstance
+  - getDiagramForProcessInstance
+  - getInvolvedForProcessInstance
+  - addInvolvedForProcessInstance
+  - removeInvolvedForProcessInstance
+  - listVariablesForProcessInstance
+  - getVariableForProcessInstance
+  - createVariablesForProcessInstance
+  - updateVariablesForProcessInstance
+  - updateSingleVariableForProcessInstance
+  - createBinaryVariablesOnProcessInstance
+  - updateBinaryVariablesOnProcessInstance
 
 ##### ExecutionsService
+  - getExecution
+  - executeExecution
+  - getActivesInExecution
+  - listExecutions
+  - queryExecutions
+  - listVariablesForExecutions
+  - getVariablesForExecutions
+  - createVariablesOnExecutions
+  - updateVariablesOnExecutions
+  - updateVariableOnExecutions
+  - createBinaryVariablesOnExecutions
+  - updateBinaryVariablesOnExecutions
 
 ##### TaskService
+  - getTask
+  - listTasks
+  - updateTask
+  - queryTasks
+  - deleteTask
+  - getAllVariablesForTask
+  - getAllVariableFromTask
+  - getBinaryDataForVariable
+  - createVariableOnTask
+  - createBinaryDataOnTask
+  - updateVariableOnTask
+  - updateBinaryDataOnOnTask
+  - deleteVariableOnTask
+  - deleteAllLocalVariableOnTask
+  - getAllIdentityLinksForTask
+  - getAllIdentityLinksForTaskUsers
+  - getAllIdentityLinksForTaskGroups
+  - getSingleIdentityLinksOnTask
+  - createCommentOnTask
+  - getAllCommentsOnTask
+  - getCommentOnTask
+  - deleteCommentOnTask
+  - getAllEventsOnTask
+  - getEventOnTask
+  - createAttachmentOnTask
+  - createAttachmentOnTaskWithAttachedFile
+  - getAllAttachmentsOnTask
+  - getAttachmentOnTask
+  - getContentForAttachment
+  - deleteAttachmentOnTask
 
 ##### HistoryService
+  - 
+  - 
 
 ##### FormsService
 
