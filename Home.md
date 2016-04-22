@@ -109,8 +109,29 @@ Welcome to the ngActivitiRestService wiki!
   - deleteAttachmentOnTask
 
 ##### HistoryService
-  - 
-  - 
+  - getHistoricProcessInstance
+  - listHistoricProcessInstances
+  - queryHistoricProcessInstances
+  - deleteHistoricProcessInstances
+  - getIdentityLinksOfHistoricProcessInstance
+  - getBinaryDataForHistoricProcessInstance
+  - createNewCommentOnHistoricProcessInstance
+  - getAllCommentsOnHistoricProcessInstance
+  - getCommentOnHistoricProcessInstance
+  - deleteCommentOnHistoricProcessInstance
+  - getSingleHistoricTaskInstance
+  - getHistoricTaskInstances
+  - queryHistoricTaskInstances
+  - deleteSingleHistoricTaskInstance
+  - getIdentityLinksOfHistoricTaskInstance
+  - getBinaryDataForHistoricTaskInstance
+  - getHistoricActivityInstances
+  - queryHistoricActivityInstances
+  - listHistoricVariableInstances
+  - queryHistoricVariableInstances
+  - getHistoricDetail
+  - queryHistoricDetail
+  - getBinaryDataForHistoricDetail
 
 ##### FormsService
   - getFormData
@@ -155,4 +176,3 @@ Welcome to the ngActivitiRestService wiki!
   - getMemberInGroup
   - addMemberToGroup
   - deleteMemberFromGroup
-
