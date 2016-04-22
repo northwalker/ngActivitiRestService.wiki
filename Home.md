@@ -113,16 +113,46 @@ Welcome to the ngActivitiRestService wiki!
   - 
 
 ##### FormsService
+  - getFormData
+  - submitTaskFormData
 
 ##### DatabaseTablesService
+  - listOfTables
+  - getSingleTable
+  - getColumnInfoForSingleTable
+  - getRowDataForSingleTable
 
 ##### EngineService
+  - getEngineProperties
+  - getEngineInfo
 
 ##### JobsService
+  - getJob
+  - deleteJob
+  - getExceptionStackTraceForJob
+  - listJobs
 
 ##### UsersService
+  - getUser
+  - listUsers
+  - updateUser
+  - createUser
+  - deleteUser
+  - getUserPicture
+  - updateUserPicture
+  - listUserInfo
+  - getUserInfo  
+  - updateUserInfo
+  - createUserInfoEntry
+  - deleteUserInfo
 
 ##### GroupsService
-
-
+  - getGroup
+  - listGroup
+  - updateGroup
+  - createGroup
+  - deleteGroup
+  - getMemberInGroup
+  - addMemberToGroup
+  - deleteMemberFromGroup
 
