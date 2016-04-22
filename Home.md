@@ -43,7 +43,7 @@ Welcome to the ngActivitiRestService wiki!
   - getExtraEditorSourceForModel
   - setExtraEditorSourceForModel
 
-##### ProcessInstanceService
+##### ProcessInstanceService [API Doc](http://activiti.org/userguide/#_process_instances)
   - getProcessInstance
   - deleteProcessInstance
   - activateProcessInstance
@@ -62,7 +62,7 @@ Welcome to the ngActivitiRestService wiki!
   - createBinaryVariablesOnProcessInstance
   - updateBinaryVariablesOnProcessInstance
 
-##### ExecutionsService
+##### ExecutionsService [API Doc](http://activiti.org/userguide/#_executions)
   - getExecution
   - executeExecution
   - getActivesInExecution
@@ -76,7 +76,7 @@ Welcome to the ngActivitiRestService wiki!
   - createBinaryVariablesOnExecutions
   - updateBinaryVariablesOnExecutions
 
-##### TaskService
+##### TaskService [API Doc](http://activiti.org/userguide/#_tasks_2)
   - getTask
   - listTasks
   - updateTask
@@ -108,7 +108,7 @@ Welcome to the ngActivitiRestService wiki!
   - getContentForAttachment
   - deleteAttachmentOnTask
 
-##### HistoryService
+##### HistoryService [API Doc](http://activiti.org/userguide/#_history)
   - getHistoricProcessInstance
   - listHistoricProcessInstances
   - queryHistoricProcessInstances
@@ -133,27 +133,30 @@ Welcome to the ngActivitiRestService wiki!
   - queryHistoricDetail
   - getBinaryDataForHistoricDetail
 
-##### FormsService
+##### FormsService [API Doc](http://activiti.org/userguide/#_forms)
   - getFormData
   - submitTaskFormData
 
-##### DatabaseTablesService
+##### DatabaseTablesService [API Doc](http://activiti.org/userguide/#_database_tables)
   - listOfTables
   - getSingleTable
   - getColumnInfoForSingleTable
   - getRowDataForSingleTable
 
-##### EngineService
+##### EngineService [API Doc](http://activiti.org/userguide/#_engine)
   - getEngineProperties
   - getEngineInfo
 
-##### JobsService
+##### RunTimeService [API Doc](http://activiti.org/userguide/#_runtime)
+  - runtimeSignal
+
+##### JobsService [API Doc](http://activiti.org/userguide/#_jobs)
   - getJob
   - deleteJob
   - getExceptionStackTraceForJob
   - listJobs
 
-##### UsersService
+##### UsersService [API Doc](http://activiti.org/userguide/#_users)
   - getUser
   - listUsers
   - updateUser
@@ -167,7 +170,7 @@ Welcome to the ngActivitiRestService wiki!
   - createUserInfoEntry
   - deleteUserInfo
 
-##### GroupsService
+##### GroupsService [API Doc](http://activiti.org/userguide/#_groups)
   - getGroup
   - listGroup
   - updateGroup
